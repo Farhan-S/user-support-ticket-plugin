@@ -32,4 +32,4 @@ Thumbs.db
 *.cache
 
 # env files (secrets - never commit)
-.env*
+config.bat
